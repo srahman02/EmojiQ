@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     title: "EmojiQ — Think You Know Your Emojis?",
     description: "Race friends to decode emoji puzzles in real time. 500+ puzzles, 12 categories. Free to play!",
     type: "website",
-    url: "https://your-domain.com",
+    url: process.env.NEXT_PUBLIC_APP_URL ?? 'https://emojiq.app',
   },
   twitter: {
     card: "summary_large_image",

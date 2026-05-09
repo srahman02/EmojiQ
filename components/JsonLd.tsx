@@ -5,7 +5,7 @@ export default function JsonLd() {
       {
         '@type': 'WebApplication',
         name: 'EmojiQ',
-        url: 'https://your-domain.com',
+        url: process.env.NEXT_PUBLIC_APP_URL ?? 'https://emojiq.app',
         description: 'Free multiplayer emoji guessing game. Guess movies, TV shows, songs, books, and more from emoji clues. Play in real time with friends — no download needed.',
         applicationCategory: 'GameApplication',
         operatingSystem: 'Web Browser',
